@@ -27,6 +27,7 @@
 9. [Format du rapport JSON](#9-format-du-rapport-json)
 10. [Compiler un exécutable](#10-compiler-un-exécutable)
 11. [Limites et avertissements](#11-limites-et-avertissements)
+12. [FAQ](#12-FAQ)
 
 ---
 
@@ -292,6 +293,20 @@ pyinstaller --onefile --windowed --name "E2py" e2py.py
 - Les codecs rares ou fichiers corrompus peuvent échouer à l'ouverture.
 - Pour une **certification officielle** (diffusion TV, plateformes, cinéma) : [hardingfpa.tv](https://www.hardingfpa.tv)
 
+## 12. FAQ
+
+| Question                          | Réponse                                                                     |
+| --------------------------------- | --------------------------------------------------------------------------- |
+| Ça marche pas, c’est normal ?     | Oui. C’est probablement la faute à ton PC. Ou à toi. Ou aux deux.           |
+| Pourquoi c’est lent ?             | Parce que ta vidéo est en 4K, ou que ton CPU a 10 ans. Ou les deux.         |
+| Je peux vendre ce code ?          | Bien sûr ! Mais si tu deviens riche, invite-moi un café. (Ou pas.)          |
+| C’est sûr à 100% ?                | Non. Rien ne l’est. Même pas la mort. (Désolé pour le spoil.)               |
+| Je peux l’utiliser pour pirater ? | Techniquement oui, mais zeima te regarde avec déception. (Et le FBI aussi.) |
+| Je peux modifier le code ?        | DO WHAT THE FUCK YOU WANT TO. (Mais assume les conséquences.)               |
+| C’est compatible Mac ?            | Peut-être. Essaye et dis-moi. (Ou pas.)                                     |
+| Pourquoi ce nom, "E2py" ?         | Parce que "EpilepsyDetector3000" était déjà pris. (Et trop long à taper.)   |
+| Je peux en faire un chapeau ?     | Oui. Mais envoye une photo. (Pour la science.)                              |
+
 ---
 
 ---
@@ -311,6 +326,7 @@ pyinstaller --onefile --windowed --name "E2py" e2py.py
 9. [JSON report format](#9-json-report-format)
 10. [Building an executable](#10-building-an-executable)
 11. [Limitations and disclaimer](#11-limitations-and-disclaimer)
+12. [Q/A](#12-Q/A)
 
 ---
 
@@ -576,12 +592,28 @@ pyinstaller --onefile --windowed --name "E2py" e2py.py
 - Unusual codecs or corrupted files may fail to open.
 - For **official certification** (broadcast TV, streaming platforms, cinema): [hardingfpa.tv](https://www.hardingfpa.tv)
 
+## 12.Q/A
+
+| Question                           | Answer                                                                    |
+| ---------------------------------- | ------------------------------------------------------------------------- |
+| Is it not working? Is that normal? | Yes. It’s probably your PC’s fault. Or yours. Or both.                    |
+| Why is it so slow?                 | Because your video is in 4K, or your CPU is 10 years old. Or both.        |
+| Can I sell this code?              | Of course! But if you get rich, buy me a coffee. (Or don’t.)              |
+| Is it 100% reliable?               | No. Nothing is. Not even death. (Sorry for the spoiler.)                  |
+| Can I use it for hacking?          | Technically yes, but zeima is judging you. (And so is the FBI.)           |
+| Can I modify the code?             | DO WHAT THE FUCK YOU WANT TO. (But own the consequences.)                 |
+| Is it Mac-compatible?              | Maybe. Try it and let me know. (Or don’t.)                                |
+| Why the name "E2py"?               | Because "EpilepsyDetector3000" was already taken. (And too long to type.) |
+| Can I turn it into a hat?          | Yes. But send a photo. (For science.)                                     |
+| What’s the answer to everything?   | 42, but I’m not Mistral, let alone Claude.                                |
+
 ---
 
 ## Licence / License
 
-Ce projet est distribué sous licence MIT.
-This project is distributed under the MIT licence.
+Ce projet est distribué sous licence WTFPL.
+This project is distributed under the WTFPL licence.
+**Read the license thank you**
 
 ---
 
